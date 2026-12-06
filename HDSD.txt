@@ -1,0 +1,9 @@
+﻿HUONG DAN SU DUNG - MOD X x H TEAM AUTO KS KY GUI v2.5.0
+
+1. Giai nen toan bo thu muc va chay ModX_HTeam_AutoKSKiGui.exe.
+2. Giao dien QLTK mo tai http://127.0.0.1:20297.
+3. Vao tab Bo Keo KS de cai dat Rule san (ID vat pham, gia tran Vang/Ngoc, loc chi so/sao, delay quet ms).
+4. Vao tab Tai Khoan -> Them Acc -> gan Proxy (khuyen nghi 1-2 acc / Proxy).
+5. Bam Chay -> chon [1] Chay hien tab (NroClient250) hoac [2] Chay an tab (Rust IOCP sieu nhe).
+
+Ho tro / Proxy sach: Zalo 0961.916.167 | https://antibug.online
